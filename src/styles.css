@@ -243,3 +243,69 @@
     transform: translateX(3px);
   }
 }
+
+@keyframes studio-image-breathe {
+  from { transform: scale(1); }
+  to { transform: scale(1.055); }
+}
+
+@keyframes studio-sheen {
+  0%, 65% { transform: translateX(-150%) skewX(-20deg); }
+  100% { transform: translateX(450%) skewX(-20deg); }
+}
+
+@keyframes studio-scroll-line {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes studio-photo-travel {
+  from { translate: 0 8px; }
+  to { translate: 0 -8px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #home img {
+    animation: studio-image-breathe 12s ease-in-out infinite alternate;
+  }
+
+  .studio-hover {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .studio-hover::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 22%;
+    background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--background) 20%, transparent), transparent);
+    pointer-events: none;
+    animation: studio-sheen 7s ease-in-out infinite;
+  }
+
+  .studio-hover:active {
+    scale: 0.97;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      height: 3px;
+      background: var(--rose);
+      transform-origin: left;
+      z-index: 60;
+      pointer-events: none;
+      animation: studio-scroll-line linear both;
+      animation-timeline: scroll();
+    }
+
+    .studio-gallery-photo img {
+      scale: 1.06;
+      animation: studio-photo-travel linear both;
+      animation-timeline: view();
+    }
+  }
+}
