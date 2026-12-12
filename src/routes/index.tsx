@@ -7,6 +7,8 @@ import { InquiryProvider } from "@/components/site/InquiryProvider";
 import { Offerings } from "@/components/site/Offerings";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { StudioIntro } from "@/components/site/StudioIntro";
+import { StudioGallery } from "@/components/site/StudioGallery";
+import { StudioMotion } from "@/components/site/StudioMotion";
 
 const TITLE = "House of Amarah — Thoughtful Gifting Studio";
 const DESCRIPTION =
@@ -30,11 +32,13 @@ function Index() {
   return (
     <InquiryProvider>
       <div className="min-h-screen overflow-x-clip bg-background">
+        <StudioMotion />
         <SiteHeader />
         <main>
           <Hero />
           <StudioIntro />
           <Offerings />
+          <StudioGallery />
           <Approach />
         </main>
         <ContactFooter />

@@ -32,6 +32,12 @@ import returnGiftsLg from "@/assets/photos/house-of-amarah-return-gift-teddy-glo
 import returnGiftsSm from "@/assets/photos/house-of-amarah-return-gift-teddy-globe-600.webp.asset.json";
 import signatureBagLg from "@/assets/photos/house-of-amarah-signature-gift-bag-1200.webp.asset.json";
 import signatureBagSm from "@/assets/photos/house-of-amarah-signature-gift-bag-600.webp.asset.json";
+import studioPeonyLg from "@/assets/photos/house-of-amarah-candle-peony-1200.webp.asset.json";
+import studioPeonySm from "@/assets/photos/house-of-amarah-candle-peony-600.webp.asset.json";
+import studioOrangeLg from "@/assets/photos/house-of-amarah-candle-orange-bloom-1200.webp.asset.json";
+import studioOrangeSm from "@/assets/photos/house-of-amarah-candle-orange-bloom-600.webp.asset.json";
+import studioTeddyLg from "@/assets/photos/house-of-amarah-candle-teddy-1200.webp.asset.json";
+import studioTeddySm from "@/assets/photos/house-of-amarah-candle-teddy-600.webp.asset.json";
 
 import customCardsLg from "@/assets/photos/house-of-amarah-custom-cards-900-v2.webp.asset.json";
 import customCardsSm from "@/assets/photos/house-of-amarah-custom-cards-480-v2.webp.asset.json";
@@ -60,6 +66,9 @@ function photo(
 }
 
 export const PHOTOS = {
+  studioPeony: photo(studioPeonySm, 600, studioPeonyLg, 1200, 1594),
+  studioOrange: photo(studioOrangeSm, 600, studioOrangeLg, 1200, 1594),
+  studioTeddy: photo(studioTeddySm, 600, studioTeddyLg, 1200, 1594),
   hero: photo(heroSm, 800, heroLg, 1600, 892),
   signatureBag: photo(signatureBagSm, 600, signatureBagLg, 1200, 1594),
   sweetRose: photo(sweetRoseSm, 800, sweetRoseLg, 1600, 2400),
